@@ -1,0 +1,11 @@
+{
+  "name": "lista-tarefas",
+  "version": "1.0.0",
+  "description": "Lista de tarefas simples com pipeline CI/CD no GitHub Actions",
+  "type": "module",
+  "scripts": {
+    "test": "node --test",
+    "build": "rm -rf dist && mkdir dist && cp index.html style.css dist/ && cp -r src dist/src"
+  },
+  "engines": { "node": ">=20" }
+}
